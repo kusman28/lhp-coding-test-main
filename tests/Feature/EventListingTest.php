@@ -7,9 +7,11 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 uses(RefreshDatabase::class);
 
 it('renders the events listing shell without authentication', function () {
+    /** @phpstan-ignore-next-line */
     $this->get(route('events.index'))
         ->assertOk()
-        ->assertInertia(fn ($page) => $page
+        ->assertInertia(
+            fn ($page) => $page
             ->component('Events/Index')
             ->has('statuses', 4)
             ->where('filters.from', '2023-01-01')
@@ -26,6 +28,7 @@ it('returns a json page of events with load stats for lazy loading', function ()
         'longitude' => -74.0060,
     ]);
 
+    /** @phpstan-ignore-next-line */
     $this->getJson(route('events.data'))
         ->assertOk()
         ->assertJsonStructure([
@@ -47,6 +50,7 @@ it('filters the data endpoint by status', function () {
     Event::factory()->for($user)->create(['status' => 'published']);
     Event::factory()->for($user)->create(['status' => 'cancelled']);
 
+    /** @phpstan-ignore-next-line */
     $this->getJson(route('events.data', ['status' => 'cancelled']))
         ->assertOk()
         ->assertJsonPath('total', 1)
@@ -59,9 +63,11 @@ it('shows an event detail page with its payload', function () {
         'payload' => ['name' => 'Global Tech Summit', 'location' => ['lat' => 1.5, 'lng' => 2.5]],
     ]);
 
+    /** @phpstan-ignore-next-line */
     $this->get(route('events.show', $event))
         ->assertOk()
-        ->assertInertia(fn ($page) => $page
+        ->assertInertia(
+            fn ($page) => $page
             ->component('Events/Show')
             ->where('event.id', $event->id)
             ->where('event.payload.name', 'Global Tech Summit')
@@ -69,7 +75,10 @@ it('shows an event detail page with its payload', function () {
 });
 
 it('renders the two visualization pages and the dashboard without authentication', function () {
+    /** @phpstan-ignore-next-line */
     $this->get(route('events.visual1'))->assertOk();
+    /** @phpstan-ignore-next-line */
     $this->get(route('events.visual2'))->assertOk();
+    /** @phpstan-ignore-next-line */
     $this->get(route('dashboard'))->assertOk();
 });

@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { Head } from '@inertiajs/vue3';
 import { onBeforeUnmount, onMounted, reactive, ref } from 'vue';
-import AttendeeModal from '@/components/AttendeeModal.vue';
 import EventCard from '@/components/EventCard.vue';
 import EventFilters from '@/components/EventFilters.vue';
 import type {
@@ -22,8 +21,6 @@ const lastPage = ref<number | null>(null);
 const total = ref<number | null>(null);
 const loading = ref(false);
 const hasLoaded = ref(false);
-const activeEvent = ref<EventVisual | null>(null);
-
 const filters = reactive<VisualFilters>({ ...props.filters });
 
 const sentinel = ref<HTMLElement | null>(null);
@@ -137,7 +134,6 @@ onBeforeUnmount(() => observer?.disconnect());
                     v-for="event in events"
                     :key="event.id"
                     :event="event"
-                    @register="activeEvent = $event"
                 />
             </TransitionGroup>
 
@@ -188,8 +184,6 @@ onBeforeUnmount(() => observer?.disconnect());
         </div>
     </div>
 
-    <!-- Attendee modal -->
-    <AttendeeModal :event="activeEvent" @close="activeEvent = null" />
 </template>
 
 <style scoped>

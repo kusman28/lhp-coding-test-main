@@ -9,6 +9,7 @@ Route::get('events', [EventController::class, 'index'])->name('events.index');
 Route::get('events/data', [EventController::class, 'data'])->name('events.data');
 Route::get('events/visual-data', [EventController::class, 'visualData'])->name('events.visual-data');
 Route::get('events/{event}', [EventController::class, 'show'])->name('events.show');
+Route::get('events/{event}/register', [EventController::class, 'showRegister'])->name('events.register');
 Route::post('events/{event}/attendees', [EventController::class, 'storeAttendee'])->name('events.attendees.store');
 
 Route::get('events-grid', [EventController::class, 'visualOne'])->name('events.visual1');

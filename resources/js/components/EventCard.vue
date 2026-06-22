@@ -1,13 +1,10 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
+import { router } from '@inertiajs/vue3';
 import type { EventVisual } from '@/types/events';
 
 const props = defineProps<{
     event: EventVisual;
-}>();
-
-const emit = defineEmits<{
-    register: [event: EventVisual];
 }>();
 
 const imageIndex = ref(0);
@@ -269,13 +266,14 @@ function formatPrice(price: string, currency: string): string {
             </div>
 
             <!-- Register button -->
-            <button
+            <a
                 v-if="event.status === 'published'"
-                class="mt-1 w-full rounded-xl bg-white/10 px-4 py-2 text-sm font-medium text-white transition-all duration-200 hover:bg-white/20 active:scale-95"
-                @click="emit('register', event)"
+                :href="`/events/${event.id}/register`"
+                class="mt-1 block w-full rounded-xl bg-white/10 px-4 py-2 text-center text-sm font-medium text-white transition-all duration-200 hover:bg-white/20 active:scale-95"
+                @click.prevent="router.visit(`/events/${event.id}/register`)"
             >
                 Register Event
-            </button>
+            </a>
         </div>
     </article>
 </template>

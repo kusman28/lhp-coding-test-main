@@ -9,7 +9,7 @@ class ExampleTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_home_redirects_to_the_events_listing()
+    public function test_home_redirects_to_the_events_listing(): void
     {
         $response = $this->get(route('home'));
 

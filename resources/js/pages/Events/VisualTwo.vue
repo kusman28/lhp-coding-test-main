@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { Head } from '@inertiajs/vue3';
 import { computed, onBeforeUnmount, onMounted, reactive, ref } from 'vue';
-import AttendeeModal from '@/components/AttendeeModal.vue';
 import EventFilters from '@/components/EventFilters.vue';
 import type {
     EventVisual,
@@ -21,8 +20,6 @@ const lastPage = ref<number | null>(null);
 const total = ref<number | null>(null);
 const loading = ref(false);
 const hasLoaded = ref(false);
-const activeEvent = ref<EventVisual | null>(null);
-
 const filters = reactive<VisualFilters>({ ...props.filters });
 
 const sentinel = ref<HTMLElement | null>(null);
@@ -421,15 +418,15 @@ onBeforeUnmount(() => observer?.disconnect());
                                             </div>
 
                                             <!-- Register -->
-                                            <button
+                                            <a
                                                 v-if="
                                                     event.status === 'published'
                                                 "
+                                                :href="`/events/${event.id}/register`"
                                                 class="mt-2 self-start rounded-xl border border-white/10 px-4 py-1.5 text-xs font-medium text-white/70 transition-all duration-200 hover:border-white/20 hover:bg-white/10 hover:text-white active:scale-95"
-                                                @click="activeEvent = event"
                                             >
                                                 Register Event
-                                            </button>
+                                            </a>
                                         </div>
                                     </div>
                                 </div>
@@ -485,7 +482,6 @@ onBeforeUnmount(() => observer?.disconnect());
         </div>
     </div>
 
-    <AttendeeModal :event="activeEvent" @close="activeEvent = null" />
 </template>
 
 <style scoped>

@@ -55,6 +55,15 @@ class EventController extends Controller
         ]);
     }
 
+    public function showRegister(Event $event): Response
+    {
+        $event->load('images');
+
+        return Inertia::render('Events/Register', [
+            'event' => $this->formatForVisual($event),
+        ]);
+    }
+
     // -----------------------------------------------------------------------
     // Visual pages
     // -----------------------------------------------------------------------
