@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1c1c1c"/>
+      <stop offset="100%" style="stop-color:#3f3f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Running track oval -->
+  <ellipse cx="400" cy="260" rx="280" ry="150" fill="none" stroke="#f97316" stroke-width="8" opacity="0.8"/>
+  <ellipse cx="400" cy="260" rx="230" ry="105" fill="none" stroke="#f97316" stroke-width="4" opacity="0.5"/>
+  <!-- Runner silhouette -->
+  <circle cx="390" cy="175" r="18" fill="#fb923c"/>
+  <line x1="390" y1="193" x2="390" y2="240" stroke="#fb923c" stroke-width="6" stroke-linecap="round"/>
+  <line x1="390" y1="210" x2="365" y2="230" stroke="#fb923c" stroke-width="5" stroke-linecap="round"/>
+  <line x1="390" y1="210" x2="415" y2="225" stroke="#fb923c" stroke-width="5" stroke-linecap="round"/>
+  <line x1="390" y1="240" x2="368" y2="265" stroke="#fb923c" stroke-width="6" stroke-linecap="round"/>
+  <line x1="390" y1="240" x2="412" y2="270" stroke="#fb923c" stroke-width="6" stroke-linecap="round"/>
+  <!-- Trophy icon -->
+  <text x="400" y="380" font-family="Arial" font-size="70" text-anchor="middle" fill="#fbbf24" opacity="0.9">🏆</text>
+  <text x="400" y="455" font-family="Arial, sans-serif" font-size="22" fill="#fed7aa" text-anchor="middle" letter-spacing="6">ATHLETICS</text>
+</svg>

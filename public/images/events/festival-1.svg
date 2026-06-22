@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a00"/>
+      <stop offset="100%" style="stop-color:#4a1942"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Colorful lights/confetti -->
+  <circle cx="120" cy="100" r="20" fill="#f97316" opacity="0.8"/>
+  <circle cx="250" cy="60" r="14" fill="#eab308" opacity="0.7"/>
+  <circle cx="380" cy="80" r="18" fill="#22c55e" opacity="0.8"/>
+  <circle cx="520" cy="55" r="16" fill="#3b82f6" opacity="0.7"/>
+  <circle cx="660" cy="90" r="20" fill="#ec4899" opacity="0.8"/>
+  <circle cx="730" cy="45" r="12" fill="#f59e0b" opacity="0.7"/>
+  <!-- Bunting flags -->
+  <line x1="50" y1="50" x2="750" y2="50" stroke="#fff" stroke-width="1.5" opacity="0.4"/>
+  <polygon points="100,50 130,90 70,90" fill="#ef4444" opacity="0.8"/>
+  <polygon points="175,50 205,90 145,90" fill="#f59e0b" opacity="0.8"/>
+  <polygon points="250,50 280,90 220,90" fill="#22c55e" opacity="0.8"/>
+  <polygon points="325,50 355,90 295,90" fill="#3b82f6" opacity="0.8"/>
+  <polygon points="400,50 430,90 370,90" fill="#a855f7" opacity="0.8"/>
+  <polygon points="475,50 505,90 445,90" fill="#ec4899" opacity="0.8"/>
+  <polygon points="550,50 580,90 520,90" fill="#f97316" opacity="0.8"/>
+  <polygon points="625,50 655,90 595,90" fill="#eab308" opacity="0.8"/>
+  <polygon points="700,50 730,90 670,90" fill="#06b6d4" opacity="0.8"/>
+  <!-- Crowd silhouette -->
+  <rect x="0" y="360" width="800" height="140" fill="#0a0010"/>
+  <ellipse cx="80" cy="360" rx="30" ry="40" fill="#0a0010"/>
+  <ellipse cx="160" cy="350" rx="25" ry="38" fill="#0a0010"/>
+  <ellipse cx="240" cy="358" rx="28" ry="42" fill="#0a0010"/>
+  <ellipse cx="320" cy="345" rx="24" ry="36" fill="#0a0010"/>
+  <ellipse cx="400" cy="355" rx="30" ry="44" fill="#0a0010"/>
+  <ellipse cx="480" cy="348" rx="26" ry="40" fill="#0a0010"/>
+  <ellipse cx="560" cy="360" rx="28" ry="42" fill="#0a0010"/>
+  <ellipse cx="640" cy="352" rx="24" ry="38" fill="#0a0010"/>
+  <ellipse cx="720" cy="358" rx="30" ry="44" fill="#0a0010"/>
+  <!-- Star burst in centre -->
+  <text x="400" y="290" font-family="Arial" font-size="100" fill="#fbbf24" text-anchor="middle" opacity="0.9">★</text>
+  <text x="400" y="330" font-family="Arial, sans-serif" font-size="22" fill="#fef9c3" text-anchor="middle" letter-spacing="6">FESTIVAL</text>
+</svg>

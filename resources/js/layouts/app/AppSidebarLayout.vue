@@ -16,10 +16,10 @@ withDefaults(defineProps<Props>(), {
 </script>
 
 <template>
-    <AppShell variant="sidebar">
-        <AppSidebar />
+    <AppShell>
+        <!-- <AppSidebar /> -->
         <AppContent variant="sidebar" class="overflow-x-hidden">
-            <AppSidebarHeader :breadcrumbs="breadcrumbs" />
+            <!-- <AppSidebarHeader :breadcrumbs="breadcrumbs" /> -->
             <slot />
         </AppContent>
         <Toaster />

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d2b1f"/>
+      <stop offset="100%" style="stop-color:#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- People circles -->
+  <circle cx="250" cy="220" r="55" fill="#10b981" opacity="0.2"/>
+  <circle cx="400" cy="200" r="55" fill="#10b981" opacity="0.2"/>
+  <circle cx="550" cy="220" r="55" fill="#10b981" opacity="0.2"/>
+  <!-- Heads -->
+  <circle cx="250" cy="190" r="30" fill="#6ee7b7" opacity="0.9"/>
+  <circle cx="400" cy="170" r="30" fill="#34d399" opacity="0.9"/>
+  <circle cx="550" cy="190" r="30" fill="#6ee7b7" opacity="0.9"/>
+  <!-- Bodies -->
+  <rect x="225" y="222" width="50" height="40" rx="15" fill="#6ee7b7" opacity="0.8"/>
+  <rect x="375" y="202" width="50" height="40" rx="15" fill="#34d399" opacity="0.8"/>
+  <rect x="525" y="222" width="50" height="40" rx="15" fill="#6ee7b7" opacity="0.8"/>
+  <!-- Chat bubbles -->
+  <rect x="150" y="120" width="120" height="40" rx="12" fill="#065f46" opacity="0.8"/>
+  <text x="210" y="145" font-family="Arial" font-size="14" fill="#a7f3d0" text-anchor="middle">Hello!</text>
+  <rect x="310" y="95" width="140" height="40" rx="12" fill="#065f46" opacity="0.8"/>
+  <text x="380" y="120" font-family="Arial" font-size="14" fill="#a7f3d0" text-anchor="middle">Great ideas!</text>
+  <rect x="530" y="115" width="120" height="40" rx="12" fill="#065f46" opacity="0.8"/>
+  <text x="590" y="140" font-family="Arial" font-size="14" fill="#a7f3d0" text-anchor="middle">Let's build!</text>
+  <!-- Connecting line -->
+  <line x1="280" y1="220" x2="370" y2="200" stroke="#34d399" stroke-width="2" opacity="0.5"/>
+  <line x1="430" y1="200" x2="520" y2="220" stroke="#34d399" stroke-width="2" opacity="0.5"/>
+  <text x="400" y="440" font-family="Arial, sans-serif" font-size="22" fill="#d1fae5" text-anchor="middle" letter-spacing="6">MEETUP</text>
+</svg>

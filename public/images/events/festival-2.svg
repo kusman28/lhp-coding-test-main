@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b6b"/>
+      <stop offset="60%" style="stop-color:#ff8e53"/>
+      <stop offset="100%" style="stop-color:#2d1b00"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <!-- Sun setting -->
+  <circle cx="400" cy="280" r="80" fill="#fbbf24" opacity="0.9"/>
+  <circle cx="400" cy="320" r="80" fill="#f97316" opacity="0.6"/>
+  <!-- Ground -->
+  <rect x="0" y="360" width="800" height="140" fill="#1c0a00"/>
+  <!-- Tents/stages -->
+  <polygon points="150,360 250,240 350,360" fill="#78350f" opacity="0.9"/>
+  <polygon points="170,360 250,255 330,360" fill="#92400e" opacity="0.7"/>
+  <polygon points="450,360 560,230 670,360" fill="#78350f" opacity="0.9"/>
+  <polygon points="470,360 560,245 650,360" fill="#92400e" opacity="0.7"/>
+  <!-- Ferris wheel outline -->
+  <circle cx="680" cy="220" r="80" fill="none" stroke="#fcd34d" stroke-width="4" opacity="0.7"/>
+  <circle cx="680" cy="220" r="10" fill="#fcd34d" opacity="0.9"/>
+  <line x1="680" y1="140" x2="680" y2="300" stroke="#fcd34d" stroke-width="2" opacity="0.6"/>
+  <line x1="600" y1="220" x2="760" y2="220" stroke="#fcd34d" stroke-width="2" opacity="0.6"/>
+  <line x1="623" y1="163" x2="737" y2="277" stroke="#fcd34d" stroke-width="2" opacity="0.6"/>
+  <line x1="737" y1="163" x2="623" y2="277" stroke="#fcd34d" stroke-width="2" opacity="0.6"/>
+  <text x="400" y="445" font-family="Arial, sans-serif" font-size="22" fill="#fef3c7" text-anchor="middle" letter-spacing="6">OUTDOOR FEST</text>
+</svg>

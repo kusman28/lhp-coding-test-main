@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#111827"/>
+      <stop offset="100%" style="stop-color:#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Sculpture on pedestal -->
+  <rect x="350" y="320" width="100" height="30" rx="4" fill="#374151"/>
+  <rect x="360" y="290" width="80" height="35" fill="#4b5563"/>
+  <ellipse cx="400" cy="260" rx="45" ry="55" fill="#6b7280" opacity="0.9"/>
+  <ellipse cx="400" cy="235" rx="30" ry="35" fill="#9ca3af" opacity="0.8"/>
+  <circle cx="400" cy="210" r="20" fill="#d1d5db"/>
+  <!-- Spotlights from above -->
+  <ellipse cx="250" cy="500" rx="30" ry="200" fill="#fcd34d" opacity="0.06" transform="rotate(-20,250,500)"/>
+  <ellipse cx="400" cy="500" rx="25" ry="220" fill="#fcd34d" opacity="0.08"/>
+  <ellipse cx="550" cy="500" rx="30" ry="200" fill="#fcd34d" opacity="0.06" transform="rotate(20,550,500)"/>
+  <!-- Visitor silhouettes -->
+  <ellipse cx="190" cy="400" rx="20" ry="28" fill="#1f2937"/>
+  <circle cx="190" cy="368" r="12" fill="#374151"/>
+  <ellipse cx="610" cy="400" rx="20" ry="28" fill="#1f2937"/>
+  <circle cx="610" cy="368" r="12" fill="#374151"/>
+  <text x="400" y="455" font-family="Arial, sans-serif" font-size="22" fill="#e5e7eb" text-anchor="middle" letter-spacing="6">ART SHOW</text>
+</svg>

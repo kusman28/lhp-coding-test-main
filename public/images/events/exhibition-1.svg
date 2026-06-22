@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1c1008"/>
+      <stop offset="100%" style="stop-color:#44200a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Gallery wall -->
+  <rect x="50" y="100" width="700" height="280" fill="#1a0f05" opacity="0.7"/>
+  <!-- Artworks on wall -->
+  <rect x="90" y="130" width="150" height="110" rx="4" fill="#78350f" stroke="#fcd34d" stroke-width="3"/>
+  <rect x="100" y="140" width="130" height="90" rx="2" fill="#92400e"/>
+  <circle cx="165" cy="185" r="35" fill="#f59e0b" opacity="0.7"/>
+  <rect x="290" y="120" width="130" height="150" rx="4" fill="#1e40af" stroke="#fcd34d" stroke-width="3"/>
+  <rect x="300" y="130" width="110" height="130" rx="2" fill="#1d4ed8"/>
+  <path d="M340,180 L355,150 L370,180 L360,170 Z" fill="#60a5fa" opacity="0.9"/>
+  <ellipse cx="355" cy="230" rx="30" ry="15" fill="#93c5fd" opacity="0.5"/>
+  <rect x="460" y="130" width="160" height="120" rx="4" fill="#14532d" stroke="#fcd34d" stroke-width="3"/>
+  <rect x="470" y="140" width="140" height="100" rx="2" fill="#166534"/>
+  <path d="M540,170 L560,190 L580,160 L600,200 L470,200" fill="#22c55e" opacity="0.6"/>
+  <circle cx="510" cy="195" r="8" fill="#86efac"/>
+  <!-- Spotlight lines -->
+  <line x1="165" y1="90" x2="165" y2="130" stroke="#fcd34d" stroke-width="1" opacity="0.5"/>
+  <line x1="355" y1="90" x2="355" y2="120" stroke="#fcd34d" stroke-width="1" opacity="0.5"/>
+  <line x1="540" y1="90" x2="540" y2="130" stroke="#fcd34d" stroke-width="1" opacity="0.5"/>
+  <text x="400" y="445" font-family="Arial, sans-serif" font-size="22" fill="#fef3c7" text-anchor="middle" letter-spacing="6">EXHIBITION</text>
+</svg>

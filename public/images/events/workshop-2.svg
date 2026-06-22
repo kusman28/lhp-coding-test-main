@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c0c1a"/>
+      <stop offset="100%" style="stop-color:#1a1a3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Whiteboard -->
+  <rect x="150" y="100" width="500" height="280" rx="8" fill="#1e293b" opacity="0.9" stroke="#475569" stroke-width="2"/>
+  <!-- Diagram on whiteboard -->
+  <circle cx="400" cy="190" r="35" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <text x="400" y="198" font-family="Arial" font-size="20" fill="#38bdf8" text-anchor="middle">A</text>
+  <circle cx="280" cy="290" r="30" fill="none" stroke="#34d399" stroke-width="3"/>
+  <text x="280" y="298" font-family="Arial" font-size="20" fill="#34d399" text-anchor="middle">B</text>
+  <circle cx="520" cy="290" r="30" fill="none" stroke="#f472b6" stroke-width="3"/>
+  <text x="520" y="298" font-family="Arial" font-size="20" fill="#f472b6" text-anchor="middle">C</text>
+  <line x1="375" y1="218" x2="302" y2="264" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="425" y1="218" x2="498" y2="264" stroke="#94a3b8" stroke-width="2"/>
+  <!-- Marker -->
+  <rect x="620" y="320" width="15" height="60" rx="4" fill="#f59e0b" transform="rotate(30,628,350)"/>
+  <text x="400" y="450" font-family="Arial, sans-serif" font-size="22" fill="#cbd5e1" text-anchor="middle" letter-spacing="6">HANDS-ON</text>
+</svg>

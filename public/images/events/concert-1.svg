@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0533"/>
+      <stop offset="100%" style="stop-color:#6b21a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Stage lights -->
+  <ellipse cx="200" cy="0" rx="60" ry="180" fill="#f59e0b" opacity="0.15" transform="rotate(15,200,0)"/>
+  <ellipse cx="400" cy="0" rx="60" ry="200" fill="#ec4899" opacity="0.2"/>
+  <ellipse cx="600" cy="0" rx="60" ry="180" fill="#8b5cf6" opacity="0.15" transform="rotate(-15,600,0)"/>
+  <!-- Crowd silhouette -->
+  <rect x="0" y="380" width="800" height="120" fill="#0f0020" opacity="0.8"/>
+  <ellipse cx="100" cy="380" rx="25" ry="30" fill="#0f0020"/>
+  <ellipse cx="160" cy="375" rx="20" ry="28" fill="#0f0020"/>
+  <ellipse cx="220" cy="382" rx="22" ry="32" fill="#0f0020"/>
+  <ellipse cx="280" cy="370" rx="18" ry="26" fill="#0f0020"/>
+  <ellipse cx="340" cy="378" rx="25" ry="35" fill="#0f0020"/>
+  <ellipse cx="400" cy="368" rx="20" ry="30" fill="#0f0020"/>
+  <ellipse cx="460" cy="380" rx="23" ry="34" fill="#0f0020"/>
+  <ellipse cx="520" cy="372" rx="19" ry="28" fill="#0f0020"/>
+  <ellipse cx="580" cy="376" rx="22" ry="32" fill="#0f0020"/>
+  <ellipse cx="640" cy="370" rx="25" ry="36" fill="#0f0020"/>
+  <ellipse cx="700" cy="379" rx="20" ry="29" fill="#0f0020"/>
+  <ellipse cx="755" cy="373" rx="18" ry="27" fill="#0f0020"/>
+  <!-- Music note icon -->
+  <text x="400" y="260" font-family="Arial" font-size="120" fill="white" opacity="0.9" text-anchor="middle">♪</text>
+  <!-- Label -->
+  <text x="400" y="330" font-family="Arial, sans-serif" font-size="22" fill="#f3e8ff" text-anchor="middle" letter-spacing="6">CONCERT</text>
+</svg>

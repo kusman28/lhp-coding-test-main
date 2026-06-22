@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#022c22"/>
+      <stop offset="100%" style="stop-color:#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- Round table -->
+  <ellipse cx="400" cy="280" rx="180" ry="80" fill="#065f46" opacity="0.6" stroke="#34d399" stroke-width="2"/>
+  <!-- Chairs around table -->
+  <circle cx="400" cy="180" r="28" fill="#0f766e" opacity="0.8"/>
+  <circle cx="220" cy="270" r="28" fill="#0f766e" opacity="0.8"/>
+  <circle cx="580" cy="270" r="28" fill="#0f766e" opacity="0.8"/>
+  <circle cx="290" cy="360" r="28" fill="#0f766e" opacity="0.8"/>
+  <circle cx="510" cy="360" r="28" fill="#0f766e" opacity="0.8"/>
+  <!-- Heads on chairs -->
+  <circle cx="400" cy="178" r="16" fill="#5eead4"/>
+  <circle cx="220" cy="268" r="16" fill="#5eead4"/>
+  <circle cx="580" cy="268" r="16" fill="#5eead4"/>
+  <circle cx="290" cy="358" r="16" fill="#5eead4"/>
+  <circle cx="510" cy="358" r="16" fill="#5eead4"/>
+  <!-- Coffee cup on table -->
+  <rect x="385" y="260" width="30" height="25" rx="5" fill="#fcd34d" opacity="0.8"/>
+  <rect x="383" y="256" width="34" height="6" rx="2" fill="#f59e0b" opacity="0.9"/>
+  <text x="400" y="440" font-family="Arial, sans-serif" font-size="22" fill="#ccfbf1" text-anchor="middle" letter-spacing="6">NETWORKING</text>
+</svg>
